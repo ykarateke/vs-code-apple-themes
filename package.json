@@ -3,7 +3,7 @@
   "displayName": "Cupertino Studio",
   "description": "Apple-inspired color themes for VS Code — Dark, Light, and Midnight. Seamless UI, zero eye strain, Xcode-grade syntax highlighting.",
   "version": "0.1.0",
-  "publisher": "cupertino-studio",
+  "publisher": "YasinKarateke",
   "license": "MIT",
   "engines": {
     "vscode": "^1.80.0"
