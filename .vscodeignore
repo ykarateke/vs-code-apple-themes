@@ -1,0 +1,7 @@
+src/**
+palettes/**
+docs/**
+build.js
+PRD.md
+AGENTS.md
+.vscode/**
